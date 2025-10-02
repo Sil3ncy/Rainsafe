@@ -1,0 +1,42 @@
+cff-version: 1.0.1
+message: Please cite this software using these metadata.
+title: Rainsafe
+authors:
+  - family-names: Feitosa Ferreira dos Santos
+    given-names: Diego
+  - family-names: Pereira da Silva
+    given-names: Felipe
+  - family-names: Gabriel Silva Pereira
+    given-names: Kauan
+  - family-names: Resende Ottoni
+    given-names: Mateus
+  - family-names: Antonio Freitas Silva
+    given-names: Rikerson
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Neri Nobre
+    given-names: Cristiane
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Neves Rodrigues
+    given-names: Cristiano
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Amy Saldanha Rivero
+    given-names: Ilo
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Ramos Costa
+    given-names: Pedro Henrique
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Ribeiro da Mota
+    given-names: Rosilane
+keywords:
+  - maps
+  - navigation
+  - assistant
+repository-code: 
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2025-11-28
